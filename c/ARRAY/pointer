@@ -1,0 +1,11 @@
+#include <stdio.h>
+int main() {
+
+ int age=18;
+ int _age=25;
+ int *ptr=&age;
+ int *_ptr=&_age;
+ printf("diffrnce = %u",_ptr-ptr);
+return 0;
+}
+
